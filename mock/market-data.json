@@ -1,0 +1,12 @@
+[
+  { "symbol": "BIMEH", "price": 1725.4, "volume": 250000, "change": -0.8, "sector": "Insurance", "timestamp": "2025-10-30T12:03:00Z" },
+  { "symbol": "FOLD", "price": 890.2, "volume": 145000, "change": 1.4, "sector": "Banking", "timestamp": "2025-10-30T12:03:10Z" },
+  { "symbol": "TSME", "price": 1120.8, "volume": 98000, "change": 0.9, "sector": "Telecom", "timestamp": "2025-10-30T12:03:21Z" },
+  { "symbol": "ACPL", "price": 540.1, "volume": 214000, "change": -1.2, "sector": "Chemicals", "timestamp": "2025-10-30T12:03:33Z" },
+  { "symbol": "GOLG", "price": 3302.3, "volume": 380000, "change": 1.9, "sector": "Mining", "timestamp": "2025-10-30T12:03:44Z" },
+  { "symbol": "SODA", "price": 2015.6, "volume": 195000, "change": -0.3, "sector": "Food", "timestamp": "2025-10-30T12:03:55Z" },
+  { "symbol": "EMIR", "price": 1376.9, "volume": 72000, "change": 0.2, "sector": "Energy", "timestamp": "2025-10-30T12:04:06Z" },
+  { "symbol": "ALLY", "price": 498.8, "volume": 101000, "change": -2.1, "sector": "Automotive", "timestamp": "2025-10-30T12:04:17Z" },
+  { "symbol": "STEL", "price": 260.4, "volume": 180000, "change": 0.7, "sector": "Steel", "timestamp": "2025-10-30T12:04:28Z" },
+  { "symbol": "MELA", "price": 155.9, "volume": 155000, "change": -1.4, "sector": "Media", "timestamp": "2025-10-30T12:04:38Z" }
+]
